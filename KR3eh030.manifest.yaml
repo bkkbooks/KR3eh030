@@ -1,0 +1,654 @@
+canonical_identifier: bkk:krp/KR3eh030/v1
+canonical_location: https://kanripo.org/bkk/KR3eh030/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 醫學答問
+  identifiers:
+    krp: KR3eh030
+  tags:
+    kr-categories: KR3eh
+    tls-dates: dat04210
+  source:
+    repository: tls-texts
+    path: data/tls/KR3eh030.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR3eh030_000.yaml, hash: 'sha256:5689739f6bb99f597b0fac0e254e374c6614a842b5f1cd2d33ae8c60b8414c2a'}
+  - {seq: 1, filename: KR3eh030_001.yaml, hash: 'sha256:82b5c4fc3bd422b95981c8e1fdb611408a5de8e726e531f23823707d9a13aa97'}
+  - {seq: 2, filename: KR3eh030_002.yaml, hash: 'sha256:16a758eaca3b00e035d4aa575213e52887fd8b9d33163bc62bebfedfd5abc606'}
+  - {seq: 3, filename: KR3eh030_003.yaml, hash: 'sha256:a772f397e3da7487164a52dd4a4e62a67d86f2ee95c26a2b944f7dd68d7c2ad4'}
+  - {seq: 4, filename: KR3eh030_004.yaml, hash: 'sha256:183107f12fb9e5416b9b401d47d2e95f2ac0c6a9aa4fe6ed1ddd9f235c01547d'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR3eh030_001.markers.yaml, hash: 'sha256:6401799288660d2d949e02dc89179b5650440e245b804d4f9096114f6dca507e'}
+  - {seq: 2, role: markers, filename: assets/KR3eh030_002.markers.yaml, hash: 'sha256:7d45acb0337a65c19dd70f889911dc09bab18583a59877769f9bf76850d2b991'}
+  - {seq: 3, role: markers, filename: assets/KR3eh030_003.markers.yaml, hash: 'sha256:d8eaca6590301cab4797eb4a2e044c87fe829e898ecd4b88c6e6f419d2524225'}
+  - {seq: 4, role: markers, filename: assets/KR3eh030_004.markers.yaml, hash: 'sha256:97918e692f2cae5d7d346eabf433db96fdd462a8dea31e9ee6aa15cda0014b55'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3eh030_jc_000-d2.h1s1
+    span:
+    - front
+    - 0
+    - 434
+  label: 序
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3eh030_jc_001-d3.h1s1
+    span:
+    - body
+    - 0
+    - 21634
+  label: 卷一
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3eh030_jc_001-d3d2
+    span:
+    - body
+    - 2
+    - 643
+  label: 怎樣望診
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eh030_jc_001-d3d3
+    span:
+    - body
+    - 643
+    - 997
+  label: 頭面容色與臟腑的對應關係如何
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eh030_jc_001-d3d4
+    span:
+    - body
+    - 997
+    - 1230
+  label: 怎樣聞診
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eh030_jc_001-d3d5
+    span:
+    - body
+    - 1230
+    - 2075
+  label: 怎樣問診
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eh030_jc_001-d3d6
+    span:
+    - body
+    - 2075
+    - 2828
+  label: 怎樣切診
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eh030_jc_001-d3d7
+    span:
+    - body
+    - 2828
+    - 5464
+  label: 怎樣分別二十七種脈象
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eh030_jc_001-d3d8
+    span:
+    - body
+    - 5464
+    - 6184
+  label: 怎樣辨浮沉遲數虛實洪緩八種脈象
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eh030_jc_001-d3d9
+    span:
+    - body
+    - 6184
+    - 6509
+  label: 浮沉微洪四種脈象怎樣隨人而異
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eh030_jc_001-d3d10
+    span:
+    - body
+    - 6509
+    - 6754
+  label: 什麼是七怪脈
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eh030_jc_001-d3d11
+    span:
+    - body
+    - 6754
+    - 7099
+  label: 脈法以外還有什麼審病法
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eh030_jc_001-d3d12
+    span:
+    - body
+    - 7099
+    - 7304
+  label: 臟腑在舌面上的分屬部位如何
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eh030_jc_001-d3d13
+    span:
+    - body
+    - 7304
+    - 10046
+  label: 怎樣望舌辨證
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eh030_jc_001-d3d14
+    span:
+    - body
+    - 10046
+    - 10373
+  label: 十二經及所屬臟腑為何
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eh030_jc_001-d3d15
+    span:
+    - body
+    - 10373
+    - 12141
+  label: 十二經及所屬臟腑的相互聯繫是什麼
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eh030_jc_001-d3d16
+    span:
+    - body
+    - 12141
+    - 18164
+  label: 十二經各種證候的表現和治法如何
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eh030_jc_001-d3d17
+    span:
+    - body
+    - 18164
+    - 18572
+  label: 傷寒汗吐下三法的應用和傳變如何
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eh030_jc_001-d3d18
+    span:
+    - body
+    - 18572
+    - 21634
+  label: 怎樣辨真假表裡寒熱虛實證
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eh030_jc_002-d4.h1s1
+    span:
+    - body
+    - 0
+    - 16924
+  label: 卷二
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3eh030_jc_002-d4d2
+    span:
+    - body
+    - 2
+    - 834
+  label: 虛勞以滋補法治療不愈的原因是什麼
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eh030_jc_002-d4d3
+    span:
+    - body
+    - 834
+    - 1055
+  label: 虛勞有效的治療方法是什麼
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eh030_jc_002-d4d4
+    span:
+    - body
+    - 1055
+    - 1272
+  label: 虛勞是否有不必絕女色的說法
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eh030_jc_002-d4d5
+    span:
+    - body
+    - 1272
+    - 1483
+  label: 楊紹基和他所著醫書的情況怎樣
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eh030_jc_002-d4d6
+    span:
+    - body
+    - 1483
+    - 2186
+  label: 傳薪集怎樣治內傷虛勞
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eh030_jc_002-d4d7
+    span:
+    - body
+    - 2186
+    - 2809
+  label: 內傷病怎樣辨證治療
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eh030_jc_002-d4d8
+    span:
+    - body
+    - 2809
+    - 3541
+  label: 陰火陽火在生成上有什麼關係
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eh030_jc_002-d4d9
+    span:
+    - body
+    - 3541
+    - 4195
+  label: 陰火陽火的治療各有什麼宜忌
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eh030_jc_002-d4d10
+    span:
+    - body
+    - 4195
+    - 4762
+  label: 陽火偏亢能服知柏八味丸嗎
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eh030_jc_002-d4d11
+    span:
+    - body
+    - 4762
+    - 5187
+  label: 怎樣避免使用寒涼藥和溫熱藥的錯誤
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eh030_jc_002-d4d12
+    span:
+    - body
+    - 5187
+    - 5744
+  label: 什麼情況下可以使用寒涼攻下藥
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eh030_jc_002-d4d13
+    span:
+    - body
+    - 5744
+    - 6850
+  label: 陳修園各種醫書存在什麼偏見
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eh030_jc_002-d4d14
+    span:
+    - body
+    - 6850
+    - 7257
+  label: 陳修園將人參歸於陰柔藥中有無道理
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eh030_jc_002-d4d15
+    span:
+    - body
+    - 7257
+    - 8638
+  label: 吐血咯血的病源是什麼
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eh030_jc_002-d4d16
+    span:
+    - body
+    - 8638
+    - 9275
+  label: 吐血咯血衄血應當怎樣治療
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eh030_jc_002-d4d17
+    span:
+    - body
+    - 9275
+    - 10919
+  label: 用苦寒重藥治療失血的道理是什麼
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eh030_jc_002-d4d18
+    span:
+    - body
+    - 10919
+    - 11160
+  label: 金匱柏葉湯適合治什麼樣的吐衄
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eh030_jc_002-d4d19
+    span:
+    - body
+    - 11160
+    - 11970
+  label: 四物湯六味地黃湯能否滋陰降火
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eh030_jc_002-d4d20
+    span:
+    - body
+    - 11970
+    - 12132
+  label: 用生地汁可否治吐衄
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eh030_jc_002-d4d21
+    span:
+    - body
+    - 12132
+    - 12954
+  label: 寒涼藥能凝血故不可用於奪血證對嗎
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eh030_jc_002-d4d22
+    span:
+    - body
+    - 12954
+    - 13585
+  label: 用寒涼藥治病遇到別人責難怎麼辦
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eh030_jc_002-d4d23
+    span:
+    - body
+    - 13585
+    - 14836
+  label: 內熱體質和病愈之人能不能用補藥
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eh030_jc_002-d4d24
+    span:
+    - body
+    - 14836
+    - 15183
+  label: 麻黃人參芍藥湯治吐血的道理是什麼
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eh030_jc_002-d4d25
+    span:
+    - body
+    - 15183
+    - 15741
+  label: 黃坤載以人參乾薑湯治吐血對嗎
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eh030_jc_002-d4d26
+    span:
+    - body
+    - 15741
+    - 16691
+  label: 對黃氏諸種著作應如何評價
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eh030_jc_002-d4d27
+    span:
+    - body
+    - 16691
+    - 16924
+  label: 黃氏使用薑桂參耆等藥有什麼偏差
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh030_jc_003-d5.h1s1
+    span:
+    - body
+    - 0
+    - 8374
+  label: 卷三
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3eh030_jc_003-d5d2
+    span:
+    - body
+    - 2
+    - 1838
+  label: 喉科疾病的證治大要是什麼
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh030_jc_003-d5d3
+    span:
+    - body
+    - 1838
+    - 2257
+  label: 癲狂病怎樣進行舌脈辨證
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh030_jc_003-d5d4
+    span:
+    - body
+    - 2257
+    - 2683
+  label: 絕症有沒有真假分別
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh030_jc_003-d5d5
+    span:
+    - body
+    - 2683
+    - 3518
+  label: 五十七種絕症怎樣分辨真假
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh030_jc_003-d5d6
+    span:
+    - body
+    - 3518
+    - 6705
+  label: 神農嘗毒經與神農本草何異
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eh030_jc_003-d5d7
+    span:
+    - body
+    - 6705
+    - 8374
+  label: 十二經溫涼補瀉藥各有哪些
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3eh030_jc_004-d6.h1s1
+    span:
+    - body
+    - 0
+    - 14198
+  label: 卷四
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR3eh030_jc_004-d6d2
+    span:
+    - body
+    - 2
+    - 3332
+  label: 食物對人體有什麼損益
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3eh030_jc_004-d6d3
+    span:
+    - body
+    - 3332
+    - 3649
+  label: 制方用藥的原則是什麼
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3eh030_jc_004-d6d4
+    span:
+    - body
+    - 3649
+    - 3909
+  label: 怎樣進行方劑配伍
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3eh030_jc_004-d6d5
+    span:
+    - body
+    - 3909
+    - 4055
+  label: 用什麼態度對待古方
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3eh030_jc_004-d6d6
+    span:
+    - body
+    - 4055
+    - 10232
+  label: 常用古方的組成和適應證是什麼
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3eh030_jc_004-d6d7
+    span:
+    - body
+    - 10232
+    - 12999
+  label: 傳薪集中載有哪些良方
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3eh030_jc_004-d6d8
+    span:
+    - body
+    - 12999
+    - 13554
+  label: 梁氏家訓大略是什麼
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3eh030_jc_004-d6d9
+    span:
+    - body
+    - 13554
+    - 14198
+  label: 養生防病有哪些要訣
+  type: section
+  level: 2
+hash: sha256:f39c43d8683c2c156c5fbd532a384a16a7ecca1de86c2d2e8c3ce9ce201c593b
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
