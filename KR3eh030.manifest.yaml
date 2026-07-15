@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3eh030/v1
 canonical_location: https://kanripo.org/bkk/KR3eh030/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 醫學答問
   identifiers:
@@ -17,17 +17,17 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3eh030_000.yaml, hash: 'sha256:5689739f6bb99f597b0fac0e254e374c6614a842b5f1cd2d33ae8c60b8414c2a'}
-  - {seq: 1, filename: KR3eh030_001.yaml, hash: 'sha256:5fd5e8cc9dedcb2105b897f9706fd3f718db4433fdafbf384710a9d65bb8cf68'}
-  - {seq: 2, filename: KR3eh030_002.yaml, hash: 'sha256:41e439761c560cbb17fe21dcc59d4445aa60e45362b0f828b3275b013fcbe1c1'}
-  - {seq: 3, filename: KR3eh030_003.yaml, hash: 'sha256:4d896cc6051b502c2e30bbe70e34bd2a2e93e877525866d34991f9ea2c59a32d'}
-  - {seq: 4, filename: KR3eh030_004.yaml, hash: 'sha256:b41c8d4806cf6de6ea3ae85c9162da736f4c22422c5ff68173289b67a7e00bb4'}
+  - {seq: 0, filename: KR3eh030_000.yaml, hash: 'sha256:d81a0805eda1e2aea79e05e84ee41ab9a4c2023124c39f081fe23bd83181fbd4'}
+  - {seq: 1, filename: KR3eh030_001.yaml, hash: 'sha256:e78ccf6c7793e363ee58f7691e0892ea0c8b98fb230c8ededf82fec56d46aad9'}
+  - {seq: 2, filename: KR3eh030_002.yaml, hash: 'sha256:662922574e1d04144294a3aa5e50185e1ea16497cb19f93eaeedfaacd65c3ee4'}
+  - {seq: 3, filename: KR3eh030_003.yaml, hash: 'sha256:f468732ef54ed2c3db94ee872ef289e9c4edd03bc3dd194ed92201a57b4c2bcc'}
+  - {seq: 4, filename: KR3eh030_004.yaml, hash: 'sha256:14dddf9b1b47c5bf4d21d82815d5c0951d7c74f426176a43055be34f14d1ea3f'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3eh030_000.markers.yaml, hash: 'sha256:5071117e0e1b47ec8f6f7f5b63d0be19219db2e872bec4985218b76ec1ee98da'}
-  - {seq: 1, role: markers, filename: assets/KR3eh030_001.markers.yaml, hash: 'sha256:4e3287cd7acf4a4d98ff79194fa54502692afe7005bac37d5787a6bbdb9802a6'}
-  - {seq: 2, role: markers, filename: assets/KR3eh030_002.markers.yaml, hash: 'sha256:fffaad229caba584364f2c7482557729d51a63e6c96b48da04654a9cc7427b3d'}
-  - {seq: 3, role: markers, filename: assets/KR3eh030_003.markers.yaml, hash: 'sha256:416b541d663342cc7c09bd503558cf12de1ad243afee01c1c19b551007d772b9'}
-  - {seq: 4, role: markers, filename: assets/KR3eh030_004.markers.yaml, hash: 'sha256:30b15496b525b20a29bebd8bf892e573195966ffaade97844b9e161bc99bc9e1'}
+  - {seq: 0, role: markers, filename: assets/KR3eh030_000.markers.yaml, hash: 'sha256:a7f0f7e62b3b261aa65610e2f03dc5d28f0e96c04387d426b4ffb99c7a1d44b5'}
+  - {seq: 1, role: markers, filename: assets/KR3eh030_001.markers.yaml, hash: 'sha256:f5c0eea9b90587d545b3166612a19d6f7fb2b6d80241137191556c17618c2783'}
+  - {seq: 2, role: markers, filename: assets/KR3eh030_002.markers.yaml, hash: 'sha256:a855396b2379a4245cf624f547fb2b80b39c26c82520cc4de7eb76b06341b0a7'}
+  - {seq: 3, role: markers, filename: assets/KR3eh030_003.markers.yaml, hash: 'sha256:c4a9297c6cb8964085e536236d23c2fce5d0f3ee99e163227b2a1b033b4c36da'}
+  - {seq: 4, role: markers, filename: assets/KR3eh030_004.markers.yaml, hash: 'sha256:17ea36bb5fe3e279fffcfbd46ab6e4ab5764f6403e75681126b7030305802fe0'}
 table_of_contents:
 - ref:
     seq: 0
@@ -649,4 +649,7 @@ table_of_contents:
   label: 養生防病有哪些要訣
   type: section
   level: 2
-hash: sha256:c9288f17692bde9b048d291dee86a15fae46c7b1bc90dd5694e21ff1ee1aa5f2
+hash: sha256:03cd0664da3ac4b2d12c59da4deeb78565283f5e4d5fee403afdaad6a19e312b
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
