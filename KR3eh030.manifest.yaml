@@ -17,13 +17,13 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3eh030_000.yaml, hash: 'sha256:d81a0805eda1e2aea79e05e84ee41ab9a4c2023124c39f081fe23bd83181fbd4'}
+  - {seq: 0, filename: KR3eh030_000.yaml, hash: 'sha256:cadbd0fdb33c16dcb8c5eb07c9e8aea4a8ccb93c736a67deb7597dd3ad776187'}
   - {seq: 1, filename: KR3eh030_001.yaml, hash: 'sha256:e78ccf6c7793e363ee58f7691e0892ea0c8b98fb230c8ededf82fec56d46aad9'}
   - {seq: 2, filename: KR3eh030_002.yaml, hash: 'sha256:662922574e1d04144294a3aa5e50185e1ea16497cb19f93eaeedfaacd65c3ee4'}
   - {seq: 3, filename: KR3eh030_003.yaml, hash: 'sha256:f468732ef54ed2c3db94ee872ef289e9c4edd03bc3dd194ed92201a57b4c2bcc'}
   - {seq: 4, filename: KR3eh030_004.yaml, hash: 'sha256:14dddf9b1b47c5bf4d21d82815d5c0951d7c74f426176a43055be34f14d1ea3f'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3eh030_000.markers.yaml, hash: 'sha256:a7f0f7e62b3b261aa65610e2f03dc5d28f0e96c04387d426b4ffb99c7a1d44b5'}
+  - {seq: 0, role: markers, filename: assets/KR3eh030_000.markers.yaml, hash: 'sha256:b53943f0c03bf6ab625c9216f0a9b4e7dc58be2d7008fefeb05b1a4a8657d864'}
   - {seq: 1, role: markers, filename: assets/KR3eh030_001.markers.yaml, hash: 'sha256:454b4b1e661c2c71cd124e3c7ce0caf5f78a55dcaec169aea4bd97a82351a008'}
   - {seq: 2, role: markers, filename: assets/KR3eh030_002.markers.yaml, hash: 'sha256:f075c77fc82bf47ebb64ed219bfa85ba98260b27c1f5b92ff2a5aa14e43a8eef'}
   - {seq: 3, role: markers, filename: assets/KR3eh030_003.markers.yaml, hash: 'sha256:cd7da5b2c403517a93824b1b91f4158b8b59ddee0f0ddc521357c4b5a3353106'}
@@ -33,7 +33,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3eh030_jc_000-d2.h1s1
     span:
-    - front
+    - body
     - 0
     - 434
   label: 序
@@ -649,7 +649,7 @@ table_of_contents:
   label: 養生防病有哪些要訣
   type: section
   level: 2
-hash: sha256:6d2ddc9bf80611bb24ef98e611a7002b4638f439a6058d943ead2261302cc7e8
+hash: sha256:5be22cfcde51377d2e2798cbf98f60372d051f6d7fa582bcaab01b269db2510e
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
